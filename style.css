@@ -1,0 +1,75 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f6f6f6;
+}
+
+/* Header */
+.header {
+    background: #5d3f2e;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+/* Navbar */
+.navbar {
+    background: #3b2618;
+    padding: 10px;
+    text-align: center;
+}
+
+.navbar a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #ffcc99;
+}
+
+/* Layout utama */
+.main {
+    display: flex;
+    margin: 20px;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 25%;
+    background: #fff;
+    padding: 20px;
+    border: 2px solid #c2b8b1;
+    border-radius: 10px;
+    height: fit-content;
+}
+
+/* Content */
+.content {
+    width: 75%;
+    margin-left: 20px;
+}
+
+.menu-card {
+    background: white;
+    border: 2px solid #c2b8b1;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    transition: 0.2s;
+}
+
+.menu-card:hover {
+    background: #f0e6dd;
+}
+
+/* Footer */
+.footer {
+    margin-top: 30px;
+    text-align: center;
+    padding: 20px;
+    background: #3b2618;
+    color: white;
+}
